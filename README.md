@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/67607955080161.597768d22e415.gif" width="300">
+  <img src="./background.png" alt="Background"width="1000">
 </p>
-
 <h1 align="center">🚀 Juan David Guarnizo Gutierrez 🚀</h1>
 <h3 align="center">Backend Developer | Linux Enthusiast | API Builder</h3>
 
