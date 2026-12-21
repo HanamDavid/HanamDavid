@@ -1,9 +1,9 @@
 <p align="center">
   <img src="./background.png" alt="Background"width="1000">
 </p>
-<h1 align="center">🚀 Juan David Guarnizo Gutierrez 🚀</h1>
-<h3 align="center">Backend Developer | Linux Enthusiast | API Builder</h3>
-
+<h1 align="center">  Juan David Guarnizo Gutierrez </h1>
+<h3 align="center">  Backend Engineer & Technical Lead · Distributed Systems, APIs & Cloud</h3>
+<h3 align="center">└──────────────────────────────────────────────────┘</h3>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HanamDavid&label=Profile%20views&color=0e75b6&style=flat" alt="HanamDavid" />
   <img src="https://img.shields.io/badge/Linux-Arch%20Linux-blue?style=flat&logo=arch-linux" />
@@ -19,14 +19,17 @@
   <img src="https://media.tenor.com/dHk-LfzHrtwAAAAj/linux-computer.gif" width="120" align="right" style="margin-left: 15px;">
 </p>
 
-🔹 **Systems and Computing Engineering Student** at **National University of Colombia**  
-🔹 **Passionate about Data, world-changing technology, APIs & distributed systems**  
-🔹 **Proficient in:** Python 🐍 | Golang 🦫 | Java ☕ | C++ 🚀  
-🔹 **Tech Enthusiast:** Arch Linux 🐧 | Docker 🐳 | PostgreSQL 🗄️  
+Focused on turning ambiguous problems into well-thought, meaningful and resilient systems. I combine hands-on backend engineering (**Go, TypeScript/Node.js, Python**) with technical leadership (**ADRs, TDD, Scrum/Kanban, clear specs**) across **AWS & GCP**.
+
+- **Architecture & Craft:** Hexagonal Architecture, decoupled microservices, API design, cost/performance trade-offs, and agentic workflows (Claude Code, Codex).
+- **Trajectory:** Building toward **Staff Engineer**—treating software like bespoke tailoring: deliberate, maintainable, and grounded in impact.
+- **Beyond the terminal:** Jazz, guitar, education, classic philosophy, and Neovim tinkering.
 
 🔸 **Interests:**  
 🎵 Jazz Lover 🎸 | ⌨️ Neovim Tweaker | 💻 Open Source Contributor
 ---
+
+
 
 ## ⚙️ Tech Stack  
 
@@ -39,6 +42,12 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### 🌐 Web Development  
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
